@@ -428,5 +428,223 @@ margin-left: 40px !important;
 .main-text p{
     color: var(--second-color);
     font-size: 15px;
-    
+}
+.veille-definition {
+max-width: 800px;
+margin: 0 auto 3rem;
+text-align: center;
+line-height: 1.8;
+color: #bdbdbd;
+background: rgba(255, 77, 5, 0.05); /* Un léger rappel d'orange */
+padding: 20px;
+border-radius: 10px;
+border-left: 4px solid #ff4d05;
+}
+.veille-section {
+padding: 20px 10%;
+margin-bottom: 20px;
+}
+
+.veille-section.highlight {
+background: rgba(255, 77, 5, 0.05);
+border-left: 5px solid #ff4d05;
+border-radius: 0 15px 15px 0;
+}
+
+.veille-section h3 {
+color: #ff4d05;
+margin-bottom: 15px;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.themes-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 20px;
+padding: 20px 10%;
+}
+
+.theme-card {
+background: #2a2a2a;
+padding: 25px;
+border-radius: 15px;
+border: 1px solid #444;
+position: relative;
+}
+
+.theme-number {
+color: #ff4d05;
+font-weight: bold;
+font-size: 12px;
+text-transform: uppercase;
+display: block;
+margin-bottom: 10px;
+}
+
+.theme-card h4 {
+margin-bottom: 15px;
+color: #fff;
+}
+
+.veille-footer {
+text-align: center;
+padding: 40px 10%;
+font-style: italic;
+color: #888;
+}
+.sources-links {
+margin-top: 20px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+}
+
+.source-btn {
+border: 1px solid #ff4d05;
+color: #ff4d05;
+padding: 8px 15px;
+border-radius: 5px;
+font-size: 13px;
+text-decoration: none;
+transition: 0.3s;
+}
+
+.source-btn:hover {
+background: #ff4d05;
+color: #fff;
+}
+.projets {
+background: #121212;
+padding: 80px 10%;
+}
+
+.projet-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2.5rem;
+margin-top: 5rem;
+}
+
+.projet-box {
+position: relative;
+border-radius: 20px;
+overflow: hidden;
+display: flex;
+}
+
+.projet-box img {
+width: 100%;
+transition: 0.5s;
+}
+
+.projet-layer {
+width: 100%;
+height: 0;
+background: linear-gradient(rgba(0,0,0,0.1), #ff4d05);
+position: absolute;
+bottom: 0;
+left: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+padding: 0 40px;
+text-align: center;
+transition: 0.5s;
+overflow: hidden;
+}
+
+.projet-box:hover .projet-layer {
+height: 100%;
+}
+
+.projet-box:hover img {
+transform: scale(1.1);
+}
+
+.projet-layer h4 {
+font-size: 2rem;
+color: #fff;
+}
+
+.projet-layer p {
+color: #fff;
+font-size: 0.8rem;
+margin: 10px 0;
+}
+
+.projet-layer a {
+background: #fff;
+width: 50px;
+height: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 50%;
+}
+
+.projet-layer a i {
+color: #121212;
+font-size: 20px;
+}
+.contact {
+padding: 80px 10%;
+background: #121212;
+}
+
+.contact-content {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 3rem;
+margin-top: 4rem;
+}
+
+.contact-info {
+flex: 1;
+}
+
+.info-box {
+display: flex;
+align-items: center;
+gap: 15px;
+margin-bottom: 20px;
+}
+
+.info-box i {
+color: #ff4d05;
+font-size: 25px;
+}
+
+form {
+flex: 1;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+form input, form textarea {
+padding: 15px;
+background: #2a2a2a;
+border: none;
+outline: none;
+border-radius: 10px;
+color: #fff;
+font-family: 'Poppins', sans-serif;
+}
+
+.btn-send {
+background: #ff4d05;
+color: #fff;
+font-weight: 600;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.btn-send:hover {
+background: #e64400;
+transform: scale(1.02);
 }
