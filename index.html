@@ -1,292 +1,428 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Portfolio Website</title>
-  <!---custom css link---->
-  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Darlene Foko – Développeuse web" />
+  <title>Darlene Foko | Portfolio</title>
 
-  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?
-   family=Poppins: wght@300;400;500; 600;700;800;900&display=swap" rel="stylesheet">
-
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
-  <!----header design--->
-  <header>
-    <a href="#" class="logo">Portfo<span>li</span>o.</a>
 
-    <ul class="navlist">
-      <li><a href="#home" class="active">Accueil</a></li>
-      <li><a href="#about">A propos</a></li>
-      <li><a href="#parcours">Parcours</a></li>
-      <li><a href="#veille">Veille technologique</a></li>
-      <li><a href="#projet">Projet</a></li>
-      <li><a href="#contact|">Contact</a></li>
-    </ul>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo">Darlene<span>.</span></a>
 
-    <div class="bx bx-menu" id="menu-icon">
+      <nav class="navbar__nav" id="navMenu" aria-label="Navigation principale">
+        <ul class="navbar__list">
+          <li><a href="#apropos"       class="navbar__link">À propos</a></li>
+          <li><a href="#competences"   class="navbar__link">Compétences</a></li>
+          <li><a href="#parcours"      class="navbar__link">Parcours</a></li>
+          <li><a href="#certifications" class="navbar__link">Certifications</a></li>
+          <li><a href="#veille"        class="navbar__link">Veille</a></li>
+          <li><a href="#projets"       class="navbar__link">Projets</a></li>
+          <li><a href="#contact"       class="navbar__link navbar__link--cta">Contact</a></li>
+        </ul>
+      </nav>
 
+      <button class="navbar__burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="burger__bar"></span>
+        <span class="burger__bar"></span>
+        <span class="burger__bar"></span>
+      </button>
     </div>
   </header>
 
-  <!----home section design--->
-  <section class="home" id="home">
-    <div class="home-text">
-      <div class="slide">
-        <span class="one">Bonjour,</span>
-        <span class="two">je suis</span>
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="section hero">
+
+      <!-- Décoration arrière-plan -->
+      <div class="hero__decoration" aria-hidden="true">
+
+        <!-- Blobs SVG flous animés -->
+        <svg class="hero__blobs" viewBox="0 0 1440 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <ellipse class="hblob hblob--1" cx="1150" cy="140"  rx="360" ry="320" />
+          <ellipse class="hblob hblob--2" cx="150"  cy="640"  rx="260" ry="220" />
+          <circle  class="hblob hblob--3" cx="720"  cy="420"  r="180"  />
+          <circle  class="hblob hblob--4" cx="320"  cy="180"  r="110"  />
+          <ellipse class="hblob hblob--5" cx="1300" cy="700"  rx="190" ry="150" />
+          <!-- Anneaux décoratifs (contours) -->
+          <circle  class="hring hring--1" cx="900"  cy="580"  r="130"  />
+          <circle  class="hring hring--2" cx="220"  cy="320"  r="80"   />
+          <circle  class="hring hring--3" cx="1200" cy="250"  r="60"   />
+        </svg>
+
+        <!-- Cercles flottants -->
+        <div class="hero__circle hero__circle--1"></div>
+        <div class="hero__circle hero__circle--2"></div>
+        <div class="hero__circle hero__circle--3"></div>
+        <div class="hero__circle hero__circle--4"></div>
+        <div class="hero__circle hero__circle--5"></div>
+        <div class="hero__circle hero__circle--6"></div>
+
       </div>
-      <h1>Darlène</h1>
-      <h3>Etudiante en <span> BTS SIO. </span></h3>
-      <p>Plus tard j'aimerais, créer, structurer et optimiser des solutions informatiques utiles <br>
-        et durables pour les entreprises.</p>
-      <div class="button"></div>
-      <a href="#" class="btn">Dite Bonjour</a>
-      <a href="Canva Design.png" target="_blank" class="btn-cv"> Consultez mon CV </a>
-    </div>
-    </div>
-  </section>
 
-  <!----About section design--->
-  <section class="about" id="about">
-    <div class="about-img">
-      <img src="image/B6143E5F-EB46-45A7-A34C-2377F4F25825.jpeg">
-    </div>
-    <div class="about-text">
-      <h2>A propos de <span>moi🤫</span></h2>
-      <h4>Apprentie Developpeuse</h4>
-      <p>Actuellement étudiante de 1ère année en BTS SIO(Services Informatique aux Organisations), option SLAM
-        (Solutions Logiciel et Application),
-        je me forme aux bases de l’informatique, du développement et des systèmes numériques. Après une période
-        d’hésitation sur mon orientation professionnelle,
-        j’ai choisi le domaine de l’informatique car il correspond davantage à mes compétences, à ma logique et à mon
-        intérêt pour le numérique. Je m’intéresse particulièrement
-        à l’informatique appliquée à la gestion, aux solutions numériques utilisées en entreprise et à l’optimisation
-        des systèmes informatiques. À travers ce portfolio, je présente
-        mes compétences, et ma progression dans le domaine de l’informatique, dans l’objectif de poursuivre mes études
-        et d’évoluer vers un métier lié aux technologies numériques et
-        à la gestion des systèmes informatiques.</p>
-      <a href="#" class="btn">More About</a>
-    </div>
-  </section>
+      <!-- Contenu -->
+      <div class="container hero__content">
 
-  <!---parcours section-->
-  <section class="parcours" id="parcours" style="padding: 80px 10%; background:
-   #2a2a2a;">
-    <div class="main-text" style="text-align: center;">
-      <h2><span>Mon parcours</span> scolaire🎖️</h2>
-    </div>
-    <div class="fko-large-diagonal-lines"></div>
-    <div style="max-width: 1300px; margin: 0 auto; padding: 16px" id="section-time
-lines">
-      <h2 class="fko-big-title" style="text-align: center; "></h2>
-      <div class="fko-timelines-grid">
-        <div>
-          <pre class="fko-code-block">
-</pre>
-          <div style="width: 100%; position: relative; display: flex; gap: 8px;">
-            <svg width="50px" height="100%">
-              <line x1="25" y1="0" x2="25" y2="100%" style="stroke-width: 4px" stroke="#10B981"></line>
-              <circle cx="25" cy="50%" r="12" stroke="#ecfdf5" style="stroke-width:4px">
-              </circle>
-            </svg>
-            <div
-              style="display: flex; flex-direction: column; justify-content: center; text-align: start; width: 100%; gap: 8px;">
-              <span class="fko-small-title" style="font-weight: bold;">
-                octobre 2025 - En cours
-              </span>
-              <i style="line-height: 1.5;">
-                " BTS SIO première année "
-              </i>
+        <!-- Badge disponibilité -->
+        <div class="hero__badge" role="status" aria-label="Disponible pour alternance septembre 2026">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Disponible · Alternance sept. 2026
+        </div>
+
+        <p class="hero__eyebrow">Bonjour, je suis</p>
+        <h1 class="hero__title">Darlene Foko</h1>
+
+        <p class="hero__subtitle" aria-label="Développeuse web">
+          <span id="typewriter"></span><span class="typewriter__cursor" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero__tag">BTS SIO · option SLAM · CFA INSTA Paris</p>
+        <p class="hero__desc">
+          Je crée des expériences web avec PHP, MySQL et JavaScript.
+        </p>
+        <div class="hero__actions">
+          <a href="#projets" class="btn btn--primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn--outline">Me contacter</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="apropos" class="section apropos">
+      <div class="container">
+        <h2 class="section__title">À propos</h2>
+        <p class="section__subtitle">Qui suis-je ?</p>
+
+        <div class="apropos__grid">
+          <div class="apropos__image-wrap">
+            <!-- Remplacer src par votre photo -->
+            <img src="image/avatar.png" alt="Illustration Darlene" class="apropos__avatar-img" />
+          </div>
+          <div class="apropos__text">
+            <p>Actuellement étudiante en 1ère année de BTS SIO option SLAM au CFA INSTA Paris, je me forme au développement web et aux solutions logicielles. Passionnée par l'informatique appliquée, j'ai choisi ce domaine pour sa logique et ses possibilités créatives.</p>
+            <p>Je recherche une alternance à partir de septembre 2026 en Île-de-France.</p>
+            <a href="#" class="btn btn--outline" download>Télécharger mon CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPÉTENCES ===== -->
+    <section id="competences" class="section competences">
+      <div class="container">
+        <h2 class="section__title">Compétences</h2>
+        <p class="section__subtitle">Ce que je maîtrise</p>
+
+        <div class="competences__grid">
+          <div class="skill-card">
+            <span class="skill-card__icon">💻</span>
+            <h3 class="skill-card__title">Langages</h3>
+            <ul class="skill-card__list">
+              <li>PHP</li>
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-card__icon">🗄️</span>
+            <h3 class="skill-card__title">Base de données</h3>
+            <ul class="skill-card__list">
+              <li>MySQL</li>
+              <li>phpMyAdmin</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-card__icon">🛠️</span>
+            <h3 class="skill-card__title">Outils</h3>
+            <ul class="skill-card__list">
+              <li>XAMPP</li>
+              <li>VS Code</li>
+              <li>Claude Code</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-card__icon">📐</span>
+            <h3 class="skill-card__title">Méthodes</h3>
+            <ul class="skill-card__list">
+              <li>Responsive design</li>
+              <li>MVC</li>
+              <li>Débogage</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PARCOURS ===== -->
+    <section id="parcours" class="section parcours">
+      <div class="container">
+        <h2 class="section__title">Parcours</h2>
+        <p class="section__subtitle">Formation &amp; expériences</p>
+
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">Octobre 2025 – En cours</span>
+              <h3 class="timeline__title">BTS SIO 1ère année, option SLAM</h3>
+              <p class="timeline__org">CFA INSTA Paris</p>
             </div>
           </div>
-          <div style="width: 100%; position: relative; display: flex; gap: 8px;">
-            <svg width="50px" height="100%">
-              <line x1="25" y1="0" x2="25" y2="100%" style="stroke-width: 4px" stroke="#10B981"></line>
-              <circle cx="25" cy="50%" r="12" stroke="#ecfdf5" style="stroke-width:
-          4px"></circle>
-            </svg>
-            <div
-              style="display: flex; flex-direction: column; justify-content: center; text-align: start; width: 100%; gap: 8px;">
-              <span class="fko-small-title" style="font-weight: bold;">
-                Septembre 2024 - Mai 2025
-              </span>
-              <i style="line-height: 1,5;">
-                " Obtention de mon diplome DUES (Diplome Universitaire des Etudes Scientiques), au Gabon "
-              </i>
+
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">Sept 2024 – Mai 2025</span>
+              <h3 class="timeline__title">DUES Sciences</h3>
+              <p class="timeline__org">Université au Gabon</p>
             </div>
           </div>
-          <div style="width: 100%; position: relative; display: flex; gap: 8px;">
 
-            <svg width="50px" height="100%">
-              <line x1="25" y1="0" x2="25" y2="100%" style="stroke-width: 4px" stroke="#10B981"></line>
-              <circle cx="25" cy="50%" r="12" stroke="#ecfdf5" style="stroke-width:
-4px"></circle>
-            </svg>
-            <div
-              style="display: flex; flex-direction: column; justify-content: center; text-align: start; width: 100%; gap: 8px;">
-              <span class="fko-small-title" style="font-weight: bold;">
-                septembre 2023 - Juillet 2024
-              </span>
-              <i style="line-height: 1.5;">
-                " Cycle préparatoire en MPSI, à Sup Management de Libreville "
-              </i>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">Sept 2023 – Juil 2024</span>
+              <h3 class="timeline__title">Cycle préparatoire MPSI</h3>
+              <p class="timeline__org">Sup Management Libreville</p>
             </div>
           </div>
-          <div style="width: 100%; position: relative; display: flex; gap: 8px;">
 
-            <svg width="50px" height="100%">
-              <line x1="25" y1="0" x2="25" y2="100%" style="stroke-width: 4px" stroke="#10B981"></line>
-              <circle cx="25" cy="50%" r="12" stroke="#ecfdf5" style="stroke-width:
-          4px"></circle>
-            </svg>
-            <div style="display: flex; flex-direction: column; justify-content: 
-center; text-align: start; width: 100%; gap: 8px;">
-              <span class="fko-small-title" style="font-weight: bold;">
-                Octobre 2022 - Juillet 2023
-              </span>
-              <i style="line-height: 1.5;">
-                " Obtention de mon baccalauréat, au Lycée National Leon Mba au Gabon "
-              </i>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">Oct 2022 – Juil 2023</span>
+              <h3 class="timeline__title">Baccalauréat</h3>
+              <p class="timeline__org">Lycée National Léon Mba, Gabon</p>
             </div>
           </div>
         </div>
-        <div>
-          <pre class="fko-code-block">
-</div>
-</section>
+      </div>
+    </section>
 
-  <!---competence section design-->
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section certifications">
+      <div class="container">
+        <h2 class="section__title">Certifications</h2>
+        <p class="section__subtitle">Mes accréditations</p>
 
-<section class="veille" id="veille">
-<div class="main-text">
-<h2>Veille <span>Technologique</span></h2>
-<p>Sujet : L'Authentification Passkeys (FIDO2)</p>
-</div>
-<div class="veille-definition">
-<p>
-La <strong>veille technologique</strong> est une activité de surveillance 
-continue des innovations et des évolutions du secteur informatique.
-Pour un futur développeur, elle est indispensable pour anticiper les nouveaux
- standards de sécurité et maîtriser les outils de demain.
-</p>
-</div>
-<div class="veille-section highlight">
-<h3><i class='bx bx-fingerprint'></i> Sujet de veille : Les Passkeys</h3>
-<p>
-Face à la vulnérabilité des mots de passe traditionnels (phishing, vol de base de données), une nouvelle méthode
-d'authentification a vu le jour : <strong>les Passkeys</strong>. Basés sur le standard FIDO2, ils visent à supprimer
-totalement l'usage des mots de passe au profit de la biométrie.
-</p>
-</div>
+        <div class="certifications__grid">
 
-<div class="themes-container">
-<div class="theme-card">
-<span class="theme-number">Thème 1</span>
-<h4>Comment ça fonctionne ?</h4>
-<p>Utilisation de la cryptographie asymétrique. L'appareil (smartphone ou clé physique) génère une paire de clés : une privée qui ne quitte jamais l'appareil, et une publique envoyée au site web.</p>
-</div>
+          <div class="cert-card">
+            <span class="cert-card__org-badge">Anthropic</span>
+            <img
+              src="image/cert-claude101.png"
+              alt="Certificat Claude 101 – Anthropic 2025"
+              class="cert-card__img"
+            />
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Claude 101</h3>
+              <p class="cert-card__meta">Anthropic &middot; <span class="cert-card__date">2025</span></p>
+              <a href="image/cert-claude101.png" class="btn btn--sm btn--primary" target="_blank" rel="noopener">
+                Voir le certificat
+              </a>
+            </div>
+          </div>
 
-<div class="theme-card">
-<span class="theme-number">Thème 2</span>
-<h4>La fin du Phishing</h4>
-<p>Le Passkey est lié au nom de domaine du site. Contrairement à un mot de passe, il est impossible de le donner par erreur à un faux site pirate, car l'appareil détecte que le domaine ne correspond pas.</p>
-</div>
+          <div class="cert-card">
+            <span class="cert-card__org-badge">Anthropic</span>
+            <img
+              src="image/cert-claudecode101.png"
+              alt="Certificat Claude Code 101 – Anthropic 2025"
+              class="cert-card__img"
+            />
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Claude Code 101</h3>
+              <p class="cert-card__meta">Anthropic &middot; <span class="cert-card__date">2025</span></p>
+              <a href="image/cert-claudecode101.png" class="btn btn--sm btn--primary" target="_blank" rel="noopener">
+                Voir le certificat
+              </a>
+            </div>
+          </div>
 
-<div class="theme-card">
-<span class="theme-number">Thème 3</span>
-<h4>L'adoption par les géants</h4>
-<p>Soutenu par la FIDO Alliance (Apple, Google, Microsoft), ce standard devient la norme sur Android, iOS et Windows, facilitant une transition mondiale vers un web "Passwordless".</p>
-</div>
-</div>
+        </div>
+      </div>
+    </section>
 
-<div class="veille-footer">
-<p><strong>Mes outils de veille :</strong> Flux RSS via <a href="https://feedly.com" target="_blank">Feedly</a>, Google Alerts (mots-clés : FIDO2, Passkeys).</p>
+    <!-- ===== VEILLE TECHNOLOGIQUE ===== -->
+    <section id="veille" class="section veille">
+      <div class="container">
+        <h2 class="section__title">Veille technologique</h2>
+        <p class="section__subtitle">Ce que je suis de près</p>
 
-<div class="sources-links">
-<h4>Consulter mes sources principales :</h4>
-<a href="https://www.cyber.gouv.fr/les-passkeys-une-alternative-aux-mots-de-passe" target="_blank" class="source-btn">L'ANSSI et les Passkeys</a>
-<a href="https://fidoalliance.org/passkeys/" target="_blank" class="source-btn">Standard FIDO Alliance</a>
-<a href="https://developers.google.com/identity/passkeys" target="_blank" class="source-btn">Documentation Google Dev</a>
-</div>
-</div>
+        <div class="veille__layout">
 
-<!---projet section design-->
+          <!-- Colonne gauche : Mon sujet -->
+          <div class="veille__subject">
+            <p class="veille__col-label">Mon sujet</p>
+            <h3 class="veille__subject-title">Les Passkeys (FIDO2)</h3>
+            <p class="veille__subject-desc">Alternative aux mots de passe basée sur la cryptographie asymétrique. La clé privée reste sur l'appareil, la clé publique sur le serveur — le phishing devient impossible. Soutenu par Apple, Google et Microsoft.</p>
+            <p class="veille__sources-label">Sources</p>
+            <div class="veille__sources">
+              <a href="https://www.cyber.gouv.fr/les-passkeys-une-alternative-aux-mots-de-passe" class="veille__source-btn" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                ANSSI
+              </a>
+              <a href="https://fidoalliance.org/passkeys/" class="veille__source-btn" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                FIDO Alliance
+              </a>
+              <a href="https://developers.google.com/identity/passkeys" class="veille__source-btn" target="_blank" rel="noopener">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Google Developers
+              </a>
+            </div>
+          </div>
 
-<section class="projets" id="projet">
-<div class="main-text">
-<h2>Mes <span>Projets</span></h2>
-<p>Je vous presente mon tout premier projet de site</p>
-</div>
-<div class="projet-container">
-<div class="projet-box">
-<img src="image/ecommerce_home.png" alt="Accueil E-commerce">
-<div class="projet-layer">
-<h4>Accueil</h4>
-<p>Interface principale avec mise en avant des produits.</p>
-</div>
-</div>
+          <!-- Colonne droite : Mes outils de veille -->
+          <div class="veille__tools-block">
+            <p class="veille__col-label">Mes outils de veille</p>
+            <h3 class="veille__tools-title">Newsletter TLDR</h3>
+            <p class="veille__tools-desc">Un résumé quotidien des actualités tech, livré en 5 minutes chaque matin.</p>
+            <div class="veille__pills">
+              <span class="veille__pill">TLDR IT</span>
+              <span class="veille__pill">TLDR Dev</span>
+              <span class="veille__pill">TLDR Data</span>
+            </div>
+          </div>
 
-<div class="projet-box">
-<img src="image/shop.png" alt="Catalogue">
-<div class="projet-layer">
-<h4>Boutique</h4>
-<p>Affichage dynamique des articles et filtres de recherche.</p>
-</div>
-</div>
+        </div>
 
-<div class="projet-box">
-<img src="image/panier.png" alt="Panier">
-<div class="projet-layer">
-<h4>Panier</h4>
-<p>Gestion des quantités et calcul automatique du total.</p>
-</div>
-</div>
-</div>
-     
-<!---contact section design-->
-<section class="contact" id="contact">
-<div class="main-text">
-<h2>Me <span>Contacter</span></h2>
-<p>Une question ou une opportunité ? N'hésitez pas à m'envoyer un message !</p>
-</div>
+        <!-- Preuves de veille -->
+        <div class="veille__preuves">
+          <h3 class="veille__preuves-title">Mes preuves de veille</h3>
+          <div class="veille__preuves-grid">
+            <figure class="veille__preuve-item">
+              <img src="image/preuve-tldr-liste.png" alt="Capture d'écran de mes newsletters TLDR reçues régulièrement" class="veille__preuve-img" />
+              <figcaption class="veille__preuve-caption">Mes newsletters TLDR reçues régulièrement</figcaption>
+            </figure>
+            <figure class="veille__preuve-item">
+              <img src="image/preuve-tldr-email.png" alt="Capture d'écran d'un email TLDR IT du 8 juin 2026" class="veille__preuve-img" />
+              <figcaption class="veille__preuve-caption">Exemple d'email TLDR IT du 8 juin 2026</figcaption>
+            </figure>
+          </div>
+        </div>
 
-<div class="contact-content">
-<div class="contact-info">
-<div class="info-box">
-<i class='bx bxs-envelope'></i>
-<p>fokodarlene@gmail.com</p>
-</div>
-<div class="info-box">
-<i class='bx bxs-map'></i>
-<p>Paris, France</p>
-</div>
-<div class="social-icons">
-<a href="#"><i class='bx bxl-linkedin'></i></a>
-<a href="#"><i class='bx bxl-github'></i></a>
-</div>
-</div>
+      </div>
+    </section>
 
-<form action="#">
-<input type="text" placeholder="Votre Nom" required>
-<input type="email" placeholder="Votre Email" required>
-<textarea cols="30" rows="10" placeholder="Votre Message" required></textarea>
-<input type="submit" value="Envoyer" class="btn-send">
-</form>
-</div>
-</section>
-    <!---custom js link--->
-    <script type="text/javascript" src="js/script.js"></script>
+    <!-- ===== PROJETS ===== -->
+    <section id="projets" class="section projets">
+      <div class="container">
+        <h2 class="section__title">Projets</h2>
+        <p class="section__subtitle">Mes réalisations</p>
 
+        <div class="projets__grid">
+          <article class="project-card">
+            <div class="project-card__imgs">
+              <img src="image/aura1.png" alt="AURA Cosmétique – aperçu 1" class="project-card__img-item" />
+              <img src="image/aura2.png" alt="AURA Cosmétique – aperçu 2" class="project-card__img-item" />
+              <img src="image/aura3.png" alt="AURA Cosmétique – aperçu 3" class="project-card__img-item" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">XAMPP</span>
+              </div>
+              <h3 class="project-card__title">AURA Cosmétique</h3>
+              <p class="project-card__desc">Site e-commerce PHP/MySQL complet : catalogue produits, panier d'achat, authentification utilisateur, espace d'administration et gestion des commandes.</p>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener">Démo</a>
+                <a href="#" class="btn btn--sm btn--outline" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section__title">Contact</h2>
+        <p class="section__subtitle">Travaillons ensemble</p>
+
+        <div class="contact__layout">
+          <div class="contact__info">
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">✉</span>
+              <div>
+                <p class="contact__label">Email</p>
+                <a href="mailto:fokodarlene@gmail.com" class="contact__value">fokodarlene@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">📍</span>
+              <div>
+                <p class="contact__label">Localisation</p>
+                <p class="contact__value">Paris, Île-de-France</p>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">🔗</span>
+              <div>
+                <p class="contact__label">Réseaux</p>
+                <div class="contact__socials">
+                  <a href="#" class="contact__social-link" target="_blank" rel="noopener">LinkedIn</a>
+                  <a href="#" class="contact__social-link" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Nom</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="votre@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Votre message…" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="year"></span> Darlene Foko. Tous droits réservés.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" aria-label="GitHub" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
-
-         
-    
